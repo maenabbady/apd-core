@@ -1,0 +1,22 @@
+---
+title: StateWatcher public projects
+homepage: https://www.statewatcher.com/data
+category: Government
+description: Free database of public projects in 195 countries (infrastructure, energy, water, health and more) from every kind of funder, including development banks, donors and national budgets. Each record gives cost, funders, status and dates, with a link to its official source. Downloads as CSV, JSON or Excel, plus an open API.
+version: 2026-12
+keywords: public investment, infrastructure, development finance, government projects, open data
+image:
+temporal:
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher: https://www.statewatcher.com
+organization: https://www.statewatcher.com
+issued_time:
+sources: []
